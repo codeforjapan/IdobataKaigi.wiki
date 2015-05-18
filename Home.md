@@ -1,7 +1,7 @@
 Code for Japan 井戸端会議 wiki!
 -----------------
 
-次回開催
+次回開催予定
 ---------
 ### 第73回 Code for Japan 井戸端会議 
 * 日時: 2015-05-21 (木) 19:00 - 21:00
@@ -11,4 +11,4 @@ Code for Japan 井戸端会議 wiki!
 
 過去の開催
 ----------
-* [2015年の開催予定 (2015年1月～2015年6月)](https://github.com/codeforjapan/IdobataKaigi/wiki/2015%E5%B9%B4%E3%81%AE%E9%96%8B%E5%82%AC-(2015%E5%B9%B41%E6%9C%88%EF%BD%9E2015%E5%B9%B46%E6%9C%88))
+* [2015年の開催 (2015年1月～2015年6月)](https://github.com/codeforjapan/IdobataKaigi/wiki/2015%E5%B9%B4%E3%81%AE%E9%96%8B%E5%82%AC-(2015%E5%B9%B41%E6%9C%88%EF%BD%9E2015%E5%B9%B46%E6%9C%88))
