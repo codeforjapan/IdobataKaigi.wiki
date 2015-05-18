@@ -9,5 +9,6 @@ Code for Japan 井戸端会議 wiki!
 * https://codeforjapan.doorkeeper.jp/events/24792https://www.facebook.com/events/639281936173365/
 * http://www.meetup.com/IdobataKaigi/events/222387849/
 
-
-* [井戸端会議 開催情報](https://github.com/codeforjapan/IdobataKaigi/wiki/%E9%96%8B%E5%82%AC%E6%83%85%E5%A0%B1)
+過去の開催
+----------
+* [2015年の開催予定 (2015年1月～2015年6月)](https://github.com/codeforjapan/IdobataKaigi/wiki/%E9%96%8B%E5%82%AC%E6%83%85%E5%A0%B1)
