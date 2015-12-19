@@ -1,4 +1,4 @@
-# Code for Japan 井戸端会議 WiKi
+# Code for Japan 井戸端会議 Wiki
 
 ## 過去の開催
 
